@@ -1,0 +1,40 @@
+# course-tools
+
+This repository contains instructions, templates and tools shared
+across Richard Murray's courses at Caltech.  Individual courses are
+maintained separately and are not part of this repository.
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| [`templates/guided-homework/`](templates/guided-homework/) | Framework for homework problems that students work through with an AI tutor |
+| [`AGENTS.md`](AGENTS.md) | Instructions for AI coding assistants working in the course folders |
+
+## Guided homework
+
+A student loads one Markdown file per problem into an AI chat or
+coding tool. The assistant leads them through the problem, asks them
+to work out and explain the details, and limits the help it
+gives. Theory problems are checked with Lean; numerical problems are
+implemented in Python or MATLAB.
+
+Start with the [framework
+README](templates/guided-homework/README.md), then
+[authoring.md](templates/guided-homework/authoring.md) to turn a
+problem into a guide.
+
+The framework is under development. A guide is a set of instructions
+to a model, not an enforcement mechanism.
+
+## Tracked files
+
+The `.gitignore` excludes everything by default. To add a top-level
+file or folder, add a line such as `!/name/`.
+
+## License
+
+Copyright 2026 Richard Murray. Licensed under [Creative Commons
+Attribution 4.0
+International](https://creativecommons.org/licenses/by/4.0/) (CC BY
+4.0); see [LICENSE](LICENSE).

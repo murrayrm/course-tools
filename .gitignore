@@ -1,0 +1,9 @@
+# Only shared, cross-course material is tracked here. Everything else is ignored by default:
+# course folders have their own repositories or live only in Dropbox.
+/*
+!/.gitignore
+!/AGENTS.md
+!/LICENSE
+!/README.md
+!/templates/
+.DS_Store
