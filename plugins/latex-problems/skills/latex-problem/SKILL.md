@@ -18,10 +18,11 @@ solutions and the instructor copy.
 3. Ask about anything that is not settled: what the problem should teach, the source to adapt, the
    textbook or notes whose notation to follow, and points.
 
-The files use the `exercises` LaTeX package (`exercises.sty`), which is not included with this skill.
-Check that `kpsewhich exercises.sty` or the course folder finds it. If neither does, tell the user
-rather than substituting other environments. It relies on other packages (`graphicx`, `tagging` and,
-for points in the margin, `marginnote`), which a course's macro file usually loads.
+The files use the `exercises` LaTeX package. Check that `kpsewhich exercises.sty` or the course folder
+finds it, and use that one. If neither does, offer to copy [exercises.sty](exercises.sty) from this
+skill's folder to the homework folder, rather than substituting other environments. The document
+must also load `graphicx` and, for points in the margin, `marginnote`, which a course's macro file
+usually does.
 
 ## The file
 Start from [problem-template.tex](problem-template.tex). Name the file for its content, in lower case

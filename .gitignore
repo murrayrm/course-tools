@@ -2,6 +2,8 @@
 # course folders have their own repositories or live only in Dropbox.
 /*
 !/.gitignore
+!/.githooks/
+!/scripts/
 !/.claude-plugin/
 !/AGENTS.md
 !/LICENSE

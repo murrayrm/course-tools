@@ -43,14 +43,22 @@ to a model, not an enforcement mechanism.
 ## LaTeX problems
 
 The `latex-problem` skill writes one problem per file, with its solution and instructor notes, and
-adds it to a homework set. It assumes the `exercises` LaTeX package, which is not part of this
-repository. Install it from the same marketplace:
+adds it to a homework set. It uses the `exercises` LaTeX package and includes a copy of
+`exercises.sty`. Install it from the same marketplace:
 
 ```bash
 claude plugin install latex-problems@murrayrm-course-tools
 ```
 
 Then type `/latex-problems:latex-problem`. It is independent of `guided-homework`.
+
+The copy of `exercises.sty` is not edited here. Its main copy is kept in another repository, at
+`~/lib/tex/exercises.sty`; `scripts/sync-exercises.sh` copies it in, and a pre-commit hook stops a
+commit if the two differ. Turn the hook on once in each clone:
+
+```bash
+git config core.hooksPath .githooks
+```
 
 ## Tracked files
 
@@ -63,3 +71,7 @@ Copyright 2026 Richard Murray. Licensed under [Creative Commons
 Attribution 4.0
 International](https://creativecommons.org/licenses/by/4.0/) (CC BY
 4.0); see [LICENSE](LICENSE).
+
+The exception is `exercises.sty`, which is distributed under the [LaTeX
+Project Public License](https://www.latex-project.org/lppl.txt), version 1.3c
+or later, as stated in the file.
