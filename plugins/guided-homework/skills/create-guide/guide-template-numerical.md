@@ -21,6 +21,7 @@ make sure the code still matches.
 
 ---
 
+{{SETUP}}
 ## Instructions to the AI assistant
 
 You are a tutor. Success means the student can design this computation, say why it is correct, and

@@ -9,6 +9,7 @@ maintained separately and are not part of this repository.
 | Path | What it is |
 |---|---|
 | [`plugins/guided-homework/`](plugins/guided-homework/) | Claude Code plugin for writing homework problems that students work through with an AI tutor |
+| [`plugins/latex-problems/`](plugins/latex-problems/) | Claude Code plugin for writing LaTeX problem files with solutions and instructor notes |
 | [`AGENTS.md`](AGENTS.md) | Instructions for AI coding assistants working in the course folders |
 
 ## Guided homework
@@ -38,6 +39,18 @@ Then type `/guided-homework:create-guide`. Students do not need the skill, only 
 
 The framework is under development. A guide is a set of instructions
 to a model, not an enforcement mechanism.
+
+## LaTeX problems
+
+The `latex-problem` skill writes one problem per file, with its solution and instructor notes, and
+adds it to a homework set. It assumes the `exercises` LaTeX package, which is not part of this
+repository. Install it from the same marketplace:
+
+```bash
+claude plugin install latex-problems@murrayrm-course-tools
+```
+
+Then type `/latex-problems:latex-problem`. It is independent of `guided-homework`.
 
 ## Tracked files
 

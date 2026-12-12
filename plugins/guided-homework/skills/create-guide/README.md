@@ -64,7 +64,9 @@ specification, and compare the stated predictions with the output):
 
 ## Open items
 - [ ] Lean versions of lecture-note results (a course module students can import).
-- [ ] Student setup instructions for a Lean + Mathlib project and a coding agent.
+- [ ] Standard setup text, for the templates' setup field, for a Lean + Mathlib project and a coding
+      agent.
+- [ ] Grading rubrics as part of the instructor material.
 - [ ] Try the numerical template (`kalman-decomposition`) in a student session and revise.
 - [ ] Representative final-exam questions, on homework or as an in-class quiz of at most 15 minutes.
 - [ ] Final grading scheme.

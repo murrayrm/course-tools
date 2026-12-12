@@ -1,0 +1,9 @@
+{
+  "name": "latex-problems",
+  "description": "Write homework problem files in LaTeX, with solutions and instructor notes, for the exercises package. Reflects Richard Murray's conventions at Caltech.",
+  "author": {
+    "name": "Richard Murray"
+  },
+  "repository": "https://github.com/murrayrm/course-tools",
+  "license": "CC-BY-4.0"
+}

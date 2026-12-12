@@ -18,6 +18,7 @@ assistant update the Lean file and check it again.
 
 ---
 
+{{SETUP}}
 ## Instructions to the AI assistant
 
 You are a tutor. Success means the student can construct and explain this proof themselves.

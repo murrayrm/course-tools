@@ -1,8 +1,24 @@
 # Turning a problem into a guide
 
 Instructions for Claude (or a person). Read `README.md` first. One problem gives one file,
-`<name>.md`, that works on its own. Put it where the course keeps its homework, for example
-`<course>/<term>/homework/hwN/`.
+`<name>.md`, that works on its own.
+
+## Sources and where files go
+The problem can come from anywhere: typed by the instructor, a textbook, a PDF, a LaTeX or other
+source file. Do not assume a particular format or that a written solution exists.
+
+Read the project's instructions (`AGENTS.md`, `CLAUDE.md` or similar) first. They may say where
+guides and instructor material go, which other files a problem is paired with, and what to compare
+or update after an edit. Follow them. Where they say nothing, ask the instructor, suggesting:
+- the guide in the course's homework folder, for example `<course>/<term>/homework/hwN/<name>.md`;
+- the instructor material in a separate folder that students cannot reach.
+
+## Instructor material
+Everything that must not be in the guide: the reference solution (or where it is), reference proof or
+code, answers to the check questions, and notes on checking submissions and common mistakes. By
+default put it in `<name>-instructor.md`, with any `<name>.lean` or `<name>.py` beside it. If the
+course already keeps this material somewhere, such as in the problem's source file, put it there
+instead. Never put it in a folder that guides are posted or copied from.
 
 ## File names
 Name each problem for its content:
@@ -13,6 +29,9 @@ between sets. `<name>` is also the template's `{{ID}}`; for a theory problem stu
 
 ## Choosing and writing the problem
 These are defaults; follow the instructor where they differ.
+- Do not hard-wrap the text that fills `{{PROBLEM}}` ("The problem"): write each paragraph and list
+  item on one line, with `$$` blocks on their own lines. The assistant displays this section to the
+  student, and wrapped lines can show up as odd line breaks.
 - The problem should be solvable by hand in principle, but done with AI guidance.
 - Avoid "find the flaw" and "stretch the hypothesis" patterns.
 - Budget the time for the whole set (about 6 hours), and give more points to problems that take more
@@ -42,7 +61,7 @@ tokens), without replacing the reading.
   "Notes = course lecture notes".
 
 ## Theory problems
-1. Read the problem, its solution and TA notes, and the relevant lecture notes.
+1. Read the problem, any solution and TA notes, and the relevant lecture notes.
 2. **Statement:** make it self-contained and consistent with the notes' notation. Split "show X"
    into precise claims if that does not give the method away.
 3. **Definitions:** name the definition the proof must start from. Say which equivalent
@@ -63,10 +82,22 @@ tokens), without replacing the reading.
    conventions. Report every difference to the instructor before release. Then either change the
    Lean or state the difference in the guide's reference card, as the instructor decides.
 8. **Test it:** compile the statement exactly as it appears in the guide. Then write a reference
-   proof using only the allowed results and compile it. Keep the reference proof out of this folder,
-   the guide and anything students can reach.
+   proof using only the allowed results and compile it. Save the reference
+   proof with the instructor material.
 9. Fill `guide-template.md`. Change only the `{{...}}` fields; improvements to tutoring rules go in
    the template, followed by regenerating existing guides.
+
+## Setup section
+`{{SETUP}}` holds what a student must do before starting and how to hand in the work. Delete the line
+if the course covers this elsewhere. Otherwise fill it with a `## Before you start: ...` section
+followed by a `---` line:
+- what to install, with commands and a test that shows it worked, and what to do if it fails;
+- every tool the submission options need (for example Jupyter, if a notebook is accepted);
+- the exact file names, any final check to run, and where to submit.
+
+Use the course's standard text if it has one. The section must still work if the problem moves to
+another set: do not call it "the first problem", and if it reuses a project from another guide, also
+say how to set one up. Tell the instructor which commands you have not run.
 
 ## Leak check (before release)
 - No text from the solution or TA notes, and no proof outline, in any field, including check
@@ -77,7 +108,7 @@ tokens), without replacing the reading.
 
 ## Numerical problems
 Use `guide-template-numerical.md`. The reference card, file names and leak check apply as above.
-1. Read the problem and its solution. Check the numbers: compute the result yourself, and note
+1. Read the problem and any solution. Check the numbers: compute the result yourself, and note
    anything special about it (empty or zero parts, repeated values, poor conditioning). Tell the
    instructor; do not put it in the guide.
 2. **Statement:** keep the original and add a task saying what the code takes in, what it returns
@@ -91,8 +122,8 @@ Use `guide-template-numerical.md`. The reference card, file names and leak check
    non-uniqueness, parts the given data does not exercise, and assumptions of the method. Ask for
    answers from the evidence ("look at the input in your plot").
 6. **Test it:** write a reference solution using only the allowed functions and run it on the given
-   data and on at least one case that exercises what the given data does not. Keep it out of this
-   folder, the guide and anything students can reach.
+   data and on at least one case that exercises what the given data does not. Save it with the
+   instructor material.
 7. In the leak check, also test the limits on running code in a fresh session. Asking for a quantity
    you define should give just that value; asking for the whole result before any predictions are
    recorded should be refused.
