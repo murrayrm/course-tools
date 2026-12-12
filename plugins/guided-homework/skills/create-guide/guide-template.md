@@ -157,8 +157,7 @@ Report honestly, including what was not finished. Use these headings:
 {{PROBLEM}}
 
 ## Reference card: definitions and starting point
-*This is a reference card, not a substitute for the reading: short statements only. LST = course
-notes, FBS2e = Feedback Systems, 2nd edition.*
+*This is a reference card, not a substitute for the reading: short statements only. {{READING_KEY}}*
 
 {{DEFINITIONS}}
 

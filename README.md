@@ -8,7 +8,7 @@ maintained separately and are not part of this repository.
 
 | Path | What it is |
 |---|---|
-| [`templates/guided-homework/`](templates/guided-homework/) | Framework for homework problems that students work through with an AI tutor |
+| [`plugins/guided-homework/`](plugins/guided-homework/) | Claude Code plugin for writing homework problems that students work through with an AI tutor |
 | [`AGENTS.md`](AGENTS.md) | Instructions for AI coding assistants working in the course folders |
 
 ## Guided homework
@@ -19,10 +19,22 @@ to work out and explain the details, and limits the help it
 gives. Theory problems are checked with Lean; numerical problems are
 implemented in Python or MATLAB.
 
-Start with the [framework
-README](templates/guided-homework/README.md), then
-[authoring.md](templates/guided-homework/authoring.md) to turn a
-problem into a guide.
+Start with the [framework README](plugins/guided-homework/skills/create-guide/README.md), then
+[authoring.md](plugins/guided-homework/skills/create-guide/authoring.md) to turn a problem into a guide.
+
+### Install the skill
+
+Instructors can install it in Claude Code:
+
+```bash
+claude plugin marketplace add murrayrm/course-tools
+```
+
+```bash
+claude plugin install guided-homework@murrayrm-course-tools
+```
+
+Then type `/guided-homework:create-guide`. Students do not need the skill, only the guide files.
 
 The framework is under development. A guide is a set of instructions
 to a model, not an enforcement mechanism.

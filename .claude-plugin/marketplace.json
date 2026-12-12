@@ -1,0 +1,14 @@
+{
+  "name": "murrayrm-course-tools",
+  "owner": {
+    "name": "Richard Murray"
+  },
+  "description": "Tools shared across Richard Murray's courses",
+  "plugins": [
+    {
+      "name": "guided-homework",
+      "source": "./plugins/guided-homework",
+      "description": "Write AI-tutored homework problems with Lean or numerical checks. Reflects Richard Murray's teaching choices at Caltech."
+    }
+  ]
+}

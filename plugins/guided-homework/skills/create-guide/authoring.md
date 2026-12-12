@@ -1,13 +1,30 @@
 # Turning a problem into a guide
 
 Instructions for Claude (or a person). Read `README.md` first. One problem gives one file,
-`cds131/<term>/homework/hwN/<name>.md`, that works on its own.
+`<name>.md`, that works on its own. Put it where the course keeps its homework, for example
+`<course>/<term>/homework/hwN/`.
 
 ## File names
-Name each problem for its content, as for book exercises and older homework problems:
+Name each problem for its content:
 `<name>` is a short description in lower case with hyphens, such as `unobservable-subspace`.
-Do not use the problem number. `<name>` is also the template's `{{ID}}`, so students submit
+Do not put homework or problem numbers in the file name or in the guide, so that problems can move
+between sets. `<name>` is also the template's `{{ID}}`; for a theory problem students submit
 `<name>-proof` (PDF or Markdown), `<name>.lean` and `<name>-log.md`.
+
+## Choosing and writing the problem
+These are defaults; follow the instructor where they differ.
+- The problem should be solvable by hand in principle, but done with AI guidance.
+- Avoid "find the flaw" and "stretch the hypothesis" patterns.
+- Budget the time for the whole set (about 6 hours), and give more points to problems that take more
+  effort, such as simulations.
+- Make a first Lean exercise very simple: basic linear algebra tied to a control concept.
+- Put everything required of students in the problem itself, not only in the instructions to the
+  assistant. For example, say which values the output must show.
+- When the problem uses a judgment word ("stays useful", "returns to upright"), require the student
+  to state the criterion (tolerance, time span, stopping rule), in the problem itself.
+- Keep parameter values consistent across parts, or say why they differ.
+- Do not use one symbol for two things; follow the textbook's choice.
+- Check textbook formulas before asking students to show them.
 
 ## Before writing
 Ask the instructor anything the problem source does not settle: intended learning goals, starting
@@ -21,6 +38,8 @@ tokens), without replacing the reading.
 - If a term is missing or loosely defined, tell the instructor and state in the guide what it means
   for this problem.
 - One or two lines per item. No motivation, examples or proofs. Aim for under a page.
+- Fill `{{READING_KEY}}` with what the card's abbreviations stand for, such as
+  "Notes = course lecture notes".
 
 ## Theory problems
 1. Read the problem, its solution and TA notes, and the relevant lecture notes.
@@ -33,7 +52,8 @@ tokens), without replacing the reading.
    generous list hides which items are needed. Check that the list covers every reasonable route,
    not only the reference proof's: a student on a different valid route should not get blocked.
 5. **Check questions** (3-5): meaning in words, the logical structure, a small computed example, a
-   changed hypothesis or counterexample. No answers in the file.
+   changed hypothesis or counterexample. Write them so they must be answered from the student's own
+   work or results. No answers in the file.
 6. **Lean statement:** definitions and theorems with `sorry`. It should say what the problem says,
    without doing part of the work (for example, defining a set as a `Submodule` proves it is a
    subspace).
@@ -65,8 +85,11 @@ Use `guide-template-numerical.md`. The reference card, file names and leak check
 3. **Allowed functions:** give them per problem, for both Python and MATLAB. A function that does
    the task, or a step the student should design, may be used only as a check.
 4. **Predictions and checks** come from the student. List no expected values or required checks.
+   Point out known traps in the code (for example, a diverging simulation can hang: stop it with a
+   terminating event).
 5. **Check questions** (4-6): meaning of the output, numerical choices such as tolerances,
-   non-uniqueness, parts the given data does not exercise, and assumptions of the method.
+   non-uniqueness, parts the given data does not exercise, and assumptions of the method. Ask for
+   answers from the evidence ("look at the input in your plot").
 6. **Test it:** write a reference solution using only the allowed functions and run it on the given
    data and on at least one case that exercises what the given data does not. Keep it out of this
    folder, the guide and anything students can reach.
@@ -76,3 +99,6 @@ Use `guide-template-numerical.md`. The reference card, file names and leak check
 
 For numerical problems the template's `{{MATLAB_ID}}` is `<name>` with underscores, since MATLAB
 cannot run files whose names contain hyphens.
+
+## Before release
+Have the instructor run each guide once from start to finish as a student would.

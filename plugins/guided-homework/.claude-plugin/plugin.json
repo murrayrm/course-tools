@@ -1,0 +1,9 @@
+{
+  "name": "guided-homework",
+  "description": "Write AI-tutored homework problems with Lean or numerical checks. Reflects Richard Murray's teaching choices at Caltech.",
+  "author": {
+    "name": "Richard Murray"
+  },
+  "repository": "https://github.com/murrayrm/course-tools",
+  "license": "CC-BY-4.0"
+}

@@ -2,8 +2,10 @@
 # course folders have their own repositories or live only in Dropbox.
 /*
 !/.gitignore
+!/.claude-plugin/
 !/AGENTS.md
 !/LICENSE
 !/README.md
+!/plugins/
 !/templates/
 .DS_Store

@@ -32,8 +32,7 @@ A homework set is made up of guided problems, some theory and some numerical.
 - Students may sketch first and mark gaps to fill later. A submission is complete only when no gaps
   or `sorry` remain.
 
-Check that the syllabus collaboration policy says the same thing: the Winter 2027 draft says AI
-tools may be used like a fellow student, and does not mention guides.
+Check that the course's collaboration policy says the same thing, and that it mentions guides.
 
 ## What students submit
 1. Written proof (theory) or step specification with predictions and checks (numerical).
