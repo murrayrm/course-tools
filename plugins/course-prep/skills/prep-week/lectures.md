@@ -8,7 +8,8 @@ ungraded exercises, or follow-up notebooks.
 
 One plan for the week, with:
 
-- an outline of each lecture, with a duration for each topic;
+- an outline of each lecture, with a duration for each topic. Time everything in multiples of
+  5 minutes, unless the course says otherwise;
 - what the lectures must **not** work out, because the homework asks students to do it;
 - the candidate homework problems;
 - what exists and what still has to be made;
