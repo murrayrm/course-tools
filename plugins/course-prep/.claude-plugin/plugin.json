@@ -1,0 +1,10 @@
+{
+  "name": "course-prep",
+  "description": "Prepare and check one week of a course: reading, lectures, homework, notes, and web page. Reflects Richard Murray's teaching choices at Caltech.",
+  "author": {
+    "name": "Richard Murray"
+  },
+  "repository": "https://github.com/murrayrm/course-tools",
+  "license": "CC-BY-4.0",
+  "dependencies": ["guided-homework", "latex-problems"]
+}

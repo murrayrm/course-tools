@@ -14,6 +14,11 @@
       "name": "latex-problems",
       "source": "./plugins/latex-problems",
       "description": "Write homework problem files in LaTeX, with solutions and instructor notes, for the exercises package. Reflects Richard Murray's conventions at Caltech."
+    },
+    {
+      "name": "course-prep",
+      "source": "./plugins/course-prep",
+      "description": "Prepare and check one week of a course: reading, lectures, homework, notes, and web page. Reflects Richard Murray's teaching choices at Caltech."
     }
   ]
 }
