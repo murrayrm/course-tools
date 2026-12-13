@@ -62,8 +62,24 @@ sets.
 - Check the solution independently. Compute numbers with code instead of by hand, and keep the script
   next to the problem as `<name>.py` or `<name>.m`. Try small cases for a claim that is to be proved.
   Say what you could not check.
-- `exernote` holds what only instructors should see: the intent of the problem, common mistakes, how
-  to check submissions and, if asked, a grading rubric whose points add up to the problem's total.
+
+## Instructor note
+`exernote` holds what only instructors should see.
+
+1. Open with a short paragraph on what the problem is about and what students should learn from it.
+2. Then use `\paragraph{...}` headings (not `\textbf`), leaving out any that do not apply:
+   - **Checking a submission:** what a complete submission contains and how to verify it.
+   - **Things to look for:** likely mistakes and gaps.
+   - **Check questions:** for a problem with an AI-guided version, the same questions as the guide,
+     with answers. They are optional and not graded.
+   - **Grading rubric:** points per part and per submitted item, adding up to the problem's total.
+     For a guided problem, end with: hints used, and predictions revised with the revision recorded
+     in the log, do not lower the score.
+
+For a problem with an AI-guided version, put what applies only to that version in
+`\begin{taggedblock}{ai-guided}`, including a sentence after the opening paragraph on what the version
+adds. Do not put `\leavevmode` or `\\` after `\begin{exernote}`: the package starts the note
+correctly.
 
 ## Adding it to a set
 Add it the way the set file already includes problems, typically with a course macro:

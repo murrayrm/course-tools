@@ -122,7 +122,13 @@
 \newif\ifexernote\exernotefalse		% Exercise notes are off
 \DeclareOption{notes}{
   \exernotetrue
-  \renewenvironment{exernote}{\begin{exernotex}}{\end{exernotex}}
+  % \leavevmode sets the head now, so that a note starting with a list
+  % doesn't put the first item on the head line.  Blank lines have to be
+  % turned back on here: doing it in the theorem style has no effect,
+  % since amsthm sets the head inside a box (group).
+  \renewenvironment{exernote}
+    {\begin{exernotex}\leavevmode\endlinechar=`\^^M}
+    {\end{exernotex}}
 }
 
 % Options for setting numbering exercises as part of a document
@@ -287,7 +293,7 @@
   {\color{exernotecolor}}%	Body font
   {}%		Indent amount (empty = no indent, \parindent = para indent)
   {\em}%	Thm head font
-  {: \endlinechar=`\^^M}%	Punctuation after thm head + reset blank lines
+  {: }%		Punctuation after thm head
   {0ex}%	Space after thm head (\newline = linebreak)
   {\thmname{#1}}%	Thm head spec
 

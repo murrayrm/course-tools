@@ -53,9 +53,15 @@ claude plugin install latex-problems@murrayrm-course-tools
 
 Then type `/latex-problems:latex-problem`. It is independent of `guided-homework`.
 
-The copy of `exercises.sty` is not edited here. Its main copy is kept in another repository, at
-`~/lib/tex/exercises.sty`; `scripts/sync-exercises.sh` copies it in, and a pre-commit hook stops a
-commit if the two differ. Turn the hook on once in each clone:
+The copy of `exercises.sty` is not edited here. Its main copy is kept in another repository, in
+`~/lib/tex`, and `scripts/sync-exercises.sh` copies the committed version in. Two hooks keep the
+copies in step:
+
+- a commit is stopped unless the main copy is committed and the staged copy matches it;
+- a push is stopped unless the main copy has also been pushed and matches what is being pushed.
+
+Both pass where `~/lib/tex` does not exist. To copy more files the same way, add them to `FILES` in
+the script. Turn the hooks on once in each clone:
 
 ```bash
 git config core.hooksPath .githooks
