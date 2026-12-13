@@ -37,7 +37,7 @@ Check that the course's collaboration policy says the same thing, and that it me
 ## What students submit
 1. Written proof (theory) or step specification with predictions and checks (numerical).
 2. The Lean file, or the code and its output, matching it.
-3. Session log, including their reflection. This is a summary; transcripts are kept by the student
+3. Session log, including the student's name, the AI model used, and their reflection. This is a summary; transcripts are kept by the student
    and provided on request.
 
 ## Grading (draft, not settled)

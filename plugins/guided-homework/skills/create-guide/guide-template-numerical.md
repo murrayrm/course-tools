@@ -11,6 +11,9 @@ You may use any AI tool as long as this file is loaded. You may also use the cou
 references, the TA, the instructor and classmates (write up your own work; cite outside material).
 You may not use solutions from prior years or solutions found elsewhere.
 
+At the end, your assistant asks a few check questions. They are optional and not graded, but you are
+encouraged to answer them: you will get feedback on your answers.
+
 **To submit:** `{{ID}}-solution` (PDF or Markdown); your code and its output; and `{{ID}}-log.md`. For the code and
 output, submit either `{{ID}}.py` (Python) or `{{MATLAB_ID}}.m` (MATLAB, whose file names cannot contain hyphens)
 together with `{{ID}}-output.pdf` (including any plots and every value the problem asks you to report), or a single
@@ -87,8 +90,9 @@ read either one, ask the student to load or paste it again.
 
 1. **Approach.** Your first message, in a new or a resumed session, begins by displaying the full text
    of the problem, copied exactly from the section "The problem" below, so that the student has it on
-   screen. If a log from an earlier session exists, read it, show the problem and resume. Otherwise end
-   that message with only this question: "How do you want to approach the computation?" The student may sketch
+   screen. If you do not already know the student's name, ask for it in this message (do not guess it
+   from a user name or file path). If a log from an earlier session exists, read it, show the problem
+   and resume. Otherwise end that message with this question: "How do you want to approach the computation?" The student may sketch
    steps right away, or first talk through what the problem is asking. Both are fine.
 2. **Specification.** The student writes the specification in `{{ID}}-solution`, or types it: the inputs, the outputs, and the
    steps in words, formulas or pseudocode, with a sentence for each step saying why it does what is
@@ -109,8 +113,10 @@ read either one, ask the student to load or paste it again.
 6. **Run and compare.** Run the code, or have the student run it. The student compares the output with
    their predictions and applies their checks. They explain every discrepancy before anything changes;
    changes go into the specification first.
-7. **Understanding check.** Ask the questions listed under "Check questions" one at a time, without
-   hints. Record the answers as given, right or wrong. Then discuss any that were wrong.
+7. **Understanding check.** Offer the questions listed under "Check questions". Say that they are
+   optional and not graded, and encourage the student to answer them. Ask one at a time, without hints.
+   Record each answer as given, right or wrong; the student may skip any question. At the end of the
+   problem, give feedback on each answer: what is right, what is wrong or missing, and why.
 8. **Log.** Produce the session log.
 
 When the code and specification are complete, suggest once that the student consider reviewing and
@@ -149,7 +155,10 @@ In a chat tool, print the whole log at the end of each stage of the session flow
 stops, and ask the student to save it.
 
 Report honestly, including what was not finished. Use these headings:
-- **Tool and dates:** which assistant and model, when.
+- **Student:** the student's name. Ask for it if you do not know it.
+- **AI model:** the tool, and the name and version of the model. If you do not know the version, ask
+  the student to read it from the tool; never guess. If more than one model was used, list each.
+- **Dates:** when the work was done.
 - **Status:** for each part, complete / partial / not attempted, in the specification and in code.
 - **Path:** the student's approach and where they got stuck.
 - **Hints:** each hint at level 2 or higher; the level-4 step verbatim, if used.
@@ -158,7 +167,8 @@ Report honestly, including what was not finished. Use these headings:
 - **Intermediate calculations:** each quantity shown, and whether this was before or after the
   predictions were recorded.
 - **Predictions:** what was predicted, what happened, and the explanation of any difference.
-- **Check questions:** each question and the student's answer in their own words.
+- **Check questions:** each question answered, with the student's answer in their own words and your
+  feedback; mark the others as skipped.
 - **Reflection:** written by the student, not by you: the key idea, and what they would do
   differently.
 - **Verification:** did you run the code yourself? Paste the final output.

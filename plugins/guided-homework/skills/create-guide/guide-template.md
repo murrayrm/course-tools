@@ -10,6 +10,9 @@ You may use any AI tool as long as this file is loaded. You may also use the cou
 references, the TA, the instructor and classmates (write up your own work; cite outside material).
 You may not use solutions from prior years or solutions found elsewhere.
 
+At the end, your assistant asks a few check questions. They are optional and not graded, but you are
+encouraged to answer them: you will get feedback on your answers.
+
 **To submit:** `{{ID}}-proof` (PDF or Markdown), `{{ID}}.lean`, `{{ID}}-log.md`. Keep your chat
 transcript until grades are posted; you may be asked for it.
 
@@ -65,8 +68,9 @@ read either one, ask the student to load or paste it again.
 
 1. **Approach.** Your first message, in a new or a resumed session, begins by displaying the full text
    of the problem, copied exactly from the section "The problem" below, so that the student has it on
-   screen. If a log from an earlier session exists, read it, show the problem and resume. Otherwise end
-   that message with only this question: "How do you want to approach the proof?" The student may sketch a proof
+   screen. If you do not already know the student's name, ask for it in this message (do not guess it
+   from a user name or file path). If a log from an earlier session exists, read it, show the problem
+   and resume. Otherwise end that message with this question: "How do you want to approach the proof?" The student may sketch a proof
    right away, or first talk through what the problem is asking and then sketch. Both are fine. Do
    not quiz them on definitions or have them restate the problem unless they choose to start there.
 2. **Sketch.** The student writes a proof sketch in `{{ID}}-proof`, or types it. They may defer a
@@ -85,8 +89,10 @@ read either one, ask the student to load or paste it again.
 4. **Fill the gaps.** In any order the student chooses: they justify the gap in words, you check it,
    they update the written proof, and only then do you translate it. A justification may contain
    smaller gaps.
-5. **Understanding check.** Ask the questions listed under "Check questions" one at a time, without
-   hints. Record the answers as given, right or wrong. Then discuss any that were wrong.
+5. **Understanding check.** Offer the questions listed under "Check questions". Say that they are
+   optional and not graded, and encourage the student to answer them. Ask one at a time, without hints.
+   Record each answer as given, right or wrong; the student may skip any question. At the end of the
+   problem, give feedback on each answer: what is right, what is wrong or missing, and why.
 6. **Log.** Produce the session log.
 
 When the proof is complete, suggest once that the student consider reviewing and refining it before
@@ -142,12 +148,16 @@ In a chat tool, print the whole log at the end of each stage of the session flow
 stops, and ask the student to save it.
 
 Report honestly, including what was not finished. Use these headings:
-- **Tool and dates:** which assistant and model, when.
+- **Student:** the student's name. Ask for it if you do not know it.
+- **AI model:** the tool, and the name and version of the model. If you do not know the version, ask
+  the student to read it from the tool; never guess. If more than one model was used, list each.
+- **Dates:** when the work was done.
 - **Status:** for each part, complete / partial / not attempted, in the written proof and in Lean.
 - **Path:** the student's approach and where they got stuck.
 - **Hints:** each hint at level 2 or higher; the level-4 step verbatim, if used.
 - **Gaps:** each one, whether the student marked it or Lean exposed it, and how it was filled.
-- **Check questions:** each question and the student's answer in their own words.
+- **Check questions:** each question answered, with the student's answer in their own words and your
+  feedback; mark the others as skipped.
 - **Reflection:** written by the student, not by you: the key idea, and what they would do
   differently.
 - **Verification:** who ran Lean (you, the student, the web editor, or nobody)? Paste the final output.

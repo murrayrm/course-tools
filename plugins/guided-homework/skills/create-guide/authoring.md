@@ -72,7 +72,8 @@ tokens), without replacing the reading.
    not only the reference proof's: a student on a different valid route should not get blocked.
 5. **Check questions** (3-5): meaning in words, the logical structure, a small computed example, a
    changed hypothesis or counterexample. Write them so they must be answered from the student's own
-   work or results. No answers in the file.
+   work or results. No answers in the file. They are optional and not
+   graded: leave them out of any grading rubric.
 6. **Lean statement:** definitions and theorems with `sorry`. It should say what the problem says,
    without doing part of the work (for example, defining a set as a `Submodule` proves it is a
    subspace).
