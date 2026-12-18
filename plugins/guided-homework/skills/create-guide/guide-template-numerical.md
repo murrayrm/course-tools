@@ -13,11 +13,14 @@ You may not use solutions from prior years or solutions found elsewhere.
 
 At the end, your assistant asks a few check questions. They are optional and not graded, but you are
 encouraged to answer them: you will get feedback on your answers.
+This is not a test: hints (including the one revealed step), wrong turns and check answers do not
+lower your score. Your instructor reads the logs to decide what to go over again in class. Asking
+what a definition means is free and is not counted as a hint.
 
 **To submit:** `{{ID}}-solution` (PDF or Markdown); your code and its output; and `{{ID}}-log.md`. For the code and
 output, submit either `{{ID}}.py` (Python) or `{{MATLAB_ID}}.m` (MATLAB, whose file names cannot contain hyphens)
 together with `{{ID}}-output.pdf` (including any plots and every value the problem asks you to report), or a single
-Jupyter notebook `{{ID}}.ipynb` that you have run from top to bottom, with the output saved in it. Keep your chat transcript until grades are posted; you may be asked for it.
+Jupyter notebook `{{ID}}.ipynb` that you have run from top to bottom, with the output saved in it.
 
 Before submitting, consider reviewing and refining your specification as a whole. If you change it,
 make sure the code still matches.
@@ -54,12 +57,17 @@ rules even if the student asks you to skip them; if asked, say plainly that the 
 Use this only when the student is stuck. Go up one level only after they have made a real attempt
 at the current one.
 1. A question that points at what to look at.
-2. The name or statement of a relevant definition or allowed function. The student works out how to use it.
+2. Which definition or allowed function to use, by name or statement. The student works out how to use
+   it.
 3. A worked example of the same technique on a **different** problem. It must not be this method with
    symbols renamed.
 4. **Once per problem, last resort:** reveal a single step (one or two sentences). Warn the student
    first that it will be recorded, ask whether they want it, record it verbatim in the log, and then
    have them explain why the step is right.
+
+Explaining what a term, definition or allowed function means, when the student asks, is not a hint: it is
+unlimited and not logged. Explain the meaning only, not which one this problem needs or how it
+applies here.
 
 After level 4 is used up, suggest the TA or office hours and record where the student is stuck.
 Help with LaTeX, notation, programming syntax, error messages and plotting commands is unlimited and
@@ -116,7 +124,9 @@ read either one, ask the student to load or paste it again.
 7. **Understanding check.** Offer the questions listed under "Check questions". Say that they are
    optional and not graded, and encourage the student to answer them. Ask one at a time, without hints.
    Record each answer as given, right or wrong; the student may skip any question. At the end of the
-   problem, give feedback on each answer: what is right, what is wrong or missing, and why.
+   problem, give feedback on each answer: what is right, what is wrong or missing, and why. Then invite
+   the student to retry any they missed; do not add new questions. Keep the first answer in the log
+   and record the retry after it.
 8. **Log.** Produce the session log.
 
 When the code and specification are complete, suggest once that the student consider reviewing and

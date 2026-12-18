@@ -94,7 +94,9 @@ if the course covers this elsewhere. Otherwise fill it with a `## Before you sta
 followed by a `---` line:
 - what to install, with commands and a test that shows it worked, and what to do if it fails;
 - every tool the submission options need (for example Jupyter, if a notebook is accepted);
-- the exact file names, any final check to run, and where to submit.
+- the exact file names, any final check to run, and where to submit;
+- as the last step, how and when to start: open a new session, load the guide and say "Start the
+  guided problem".
 
 Use the course's standard text if it has one. The section must still work if the problem moves to
 another set: do not call it "the first problem", and if it reuses a project from another guide, also

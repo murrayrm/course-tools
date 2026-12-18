@@ -37,12 +37,13 @@ Check that the course's collaboration policy says the same thing, and that it me
 ## What students submit
 1. Written proof (theory) or step specification with predictions and checks (numerical).
 2. The Lean file, or the code and its output, matching it.
-3. Session log, including the student's name, the AI model used, and their reflection. This is a summary; transcripts are kept by the student
-   and provided on request.
+3. Session log, including the student's name, the AI model used, and their reflection. This is a summary; transcripts are not collected.
 
 ## Grading (draft, not settled)
 Homework is a small part of the grade and most students are expected to get full credit. The final
 exam is the main check on understanding. Claude does a first pass and a person reviews its summary.
+
+Hints used, including the revealed step (level 4 of the hint ladder), do not lower the score.
 
 Suggested check, for each theory problem (for numerical problems, run the code, match it to the
 specification, and compare the stated predictions with the output):
@@ -51,7 +52,8 @@ specification, and compare the stated predictions with the output):
    statements are identical to those in the guide. Run this yourself; do not trust the log.
 2. **Match:** each Lean block corresponds to a sentence of the written proof, and no step appears
    only in Lean. Only allowed results are used.
-3. **Understanding:** the check answers and reflection show the key ideas.
+3. **Understanding:** the written work and reflection show the key ideas. Check answers are not
+   graded; read them for common confusions to go over in class.
 4. **Summary for the human grader:** how far they got, whether it is complete, hints used, which
    ideas they did or did not show, and anything that looks inconsistent.
 
