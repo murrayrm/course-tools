@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copy a local course web page (course-page.wiki) to the Murray wiki.
+"""Copy a local course web page (course-page.wiki) to a MediaWiki wiki.
 
     push-wiki.py setup                      store a bot password (once)
     push-wiki.py check                      test the stored password
@@ -12,6 +12,45 @@ one that matches no version of the local file committed to git.
 
 The password is a MediaWiki bot password, kept in the macOS Keychain.
 Uses only the Python standard library.
+
+Settings are read from course-site.json in the courses folder (--root, by
+default the folder above this script):
+    {"wiki": "https://wiki.example.edu"}
+--wiki overrides the address. api.php, index.php and the course pages are
+expected directly under it. Keep the file out of public repositories. An
+optional "keychain" entry names the Keychain item that holds the password
+(default "wiki-bot-password"). Below, <wiki> stands for the address.
+
+Setup (once)
+  0. Put the wiki address in course-site.json (see above).
+  1. Sign in to the wiki and open <wiki>/Special:BotPasswords
+  2. Create a bot password with the grant "Edit existing pages". To use
+     --create, also grant "Create, edit, and move pages".
+  3. Run "push-wiki.py setup". Enter the login name exactly as the wiki shows
+     it (Name@botname), then paste the password at the prompts.
+  4. Run "push-wiki.py check".
+
+WARNING about the bot password's allowed IP ranges: a wiki behind a proxy
+such as Cloudflare may see the proxy's address instead of yours. A range that
+limits logins to your own network then blocks every login, with only the
+message "The supplied credentials could not be authenticated." If that
+happens, restore the default ranges (0.0.0.0/0 and ::/0).
+
+Manual upload
+  If the wiki's API will not save (for example, a TypeError for action=edit,
+  a fault on the server), upload by hand. From the
+  courses folder, for example for CDS 232:
+
+  1. Check for edits made on the wiki, which pasting would overwrite:
+       scripts/push-wiki.py cds232/wi2027 --dry-run
+     Copy any into the local file first.
+  2. Copy the file to the clipboard:
+       pbcopy < cds232/wi2027/admin/course-page.wiki
+  3. Open the editor (change the page name to match):
+       open '<wiki>/index.php?title=CDS_232,_Winter_2027&action=edit'
+  4. Select all, paste, check "Show changes", and save.
+  5. Run the --dry-run again; it should say the live page matches.
+  6. Commit the .wiki file.
 """
 
 import argparse
@@ -25,8 +64,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-WIKI = "https://murray.cds.caltech.edu"
-SERVICE = "murray-wiki-bot"             # Keychain item name
+WIKI = None                             # set by load_settings()
+SERVICE = "wiki-bot-password"           # Keychain item name
 
 
 class Wiki:
@@ -76,6 +115,20 @@ class Wiki:
             {"title": title, "oldid": rev["revid"], "action": "raw"})
         with self.opener.open(f"{WIKI}/index.php?{query}", timeout=30) as raw:
             return raw.read().decode("utf-8"), rev
+
+
+def load_settings(root, wiki_url=None):
+    """Set the wiki address and Keychain item name from course-site.json."""
+    global WIKI, SERVICE
+    config = Path(root).expanduser() / "course-site.json"
+    try:
+        settings = json.loads(config.read_text())
+        SERVICE = settings.get("keychain", SERVICE)
+        WIKI = (wiki_url or settings["wiki"]).rstrip("/")
+    except (OSError, ValueError, KeyError, AttributeError):
+        if not wiki_url:
+            sys.exit(f'set "wiki" in {config}, or use --wiki')
+        WIKI = wiki_url.rstrip("/")
 
 
 def security(*args, **kwargs):
@@ -154,6 +207,10 @@ def main():
     parser.add_argument("page", help="'setup', 'check', a term folder, or a .wiki file")
     parser.add_argument("--dry-run", action="store_true",
                         help="show the changes only (no password needed)")
+    parser.add_argument("--wiki",
+                        help="wiki address (overrides course-site.json)")
+    parser.add_argument("--root", default=Path(__file__).resolve().parents[1],
+                        help="folder that holds course-site.json")
     parser.add_argument("--title", help="wiki page name")
     parser.add_argument("--summary", default="Update from local copy",
                         help="edit summary")
@@ -162,6 +219,7 @@ def main():
     parser.add_argument("--overwrite", action="store_true",
                         help="replace the page even if it was edited on the wiki")
     args = parser.parse_args()
+    load_settings(args.root, args.wiki)
 
     if args.page == "setup":
         return setup()
