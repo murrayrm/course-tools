@@ -17,8 +17,8 @@ the problem without giving away the solution. You are helping the instructor wri
 3. Follow `authoring.md`, starting from the template that fits:
    - proofs: [guide-template.md](guide-template.md)
    - computations: [guide-template-numerical.md](guide-template-numerical.md)
-4. Write the instructor material (reference solution, check-question answers, checking notes) where
-   the project keeps it, outside anything students can reach.
+4. Write the instructor material (reference solution, check-question answers, checking notes, grading
+   rubric) where the project keeps it, outside anything students can reach.
 5. Test the guide and run the leak check as `authoring.md` describes. Report what you could not test.
 
 Students read the guide: never put solutions, reference proofs, expected results or TA notes in it,

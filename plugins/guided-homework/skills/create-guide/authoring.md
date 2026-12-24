@@ -15,10 +15,26 @@ or update after an edit. Follow them. Where they say nothing, ask the instructor
 
 ## Instructor material
 Everything that must not be in the guide: the reference solution (or where it is), reference proof or
-code, answers to the check questions, and notes on checking submissions and common mistakes. By
+code, answers to the check questions, notes on checking submissions and common mistakes, and the
+grading rubric. By
 default put it in `<name>-instructor.md`, with any `<name>.lean` or `<name>.py` beside it. If the
 course already keeps this material somewhere, such as in the problem's source file, put it there
 instead. Never put it in a folder that guides are posted or copied from.
+
+## Grading rubric
+Every graded problem has one, in the instructor material and never in the guide. Ask for the
+problem's points in the set if you do not know them. If the course keeps instructor material in LaTeX
+problem files, follow the format in the `latex-problem` skill's "Instructor note", if you have it.
+
+- Give points per part and for each item the guide asks students to submit, adding up to the
+  problem's points.
+- Say what earns each item. Grade the work, not the conversation: nothing for the number of hints or
+  attempts, or for reading Lean.
+- End by stating what does not lower the score, matching what the guide tells students: hints
+  (including the revealed step), wrong turns, check answers, and predictions revised with the
+  revision recorded in the log. Check questions are optional and carry no points.
+- If students may do the problem without AI, say what the points for the Lean file or code and for the
+  log are awarded for in that case.
 
 ## File names
 Name each problem for its content:
@@ -72,8 +88,7 @@ tokens), without replacing the reading.
    not only the reference proof's: a student on a different valid route should not get blocked.
 5. **Check questions** (3-5): meaning in words, the logical structure, a small computed example, a
    changed hypothesis or counterexample. Write them so they must be answered from the student's own
-   work or results. No answers in the file. They are optional and not
-   graded: leave them out of any grading rubric.
+   work or results. No answers in the file.
 6. **Lean statement:** definitions and theorems with `sorry`. It should say what the problem says,
    without doing part of the work (for example, defining a set as a `Submodule` proves it is a
    subspace).

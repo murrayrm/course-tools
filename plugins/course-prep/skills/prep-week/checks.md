@@ -26,8 +26,9 @@ findings as a list, most serious first, saying which files disagree and where.
 - Every graded problem in the set has a grading rubric in its instructor material (by default in the
   problem's note, as the `latex-problem` skill describes). Report each one that is missing. Each
   rubric gives points per part and per submitted item, adding up to the problem's points **in the
-  set**. For a guided problem, it says that hints used, and predictions revised with the revision
-  recorded in the log, do not lower the score, and that check questions are not graded.
+  set**. For a guided problem, it says that hints used (including a revealed step), wrong turns, and
+  predictions revised with the revision recorded in the log do not lower the score, and that check
+  questions are not graded.
 - The set builds with no errors in every version the course produces (for example problem, solution,
   and instructor). Check the text of the PDFs for the intended headings and wording.
 - Formal proofs compile and reference code reproduces the quoted numbers. Say if not rerun.

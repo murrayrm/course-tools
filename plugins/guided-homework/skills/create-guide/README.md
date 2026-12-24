@@ -43,7 +43,8 @@ Check that the course's collaboration policy says the same thing, and that it me
 Homework is a small part of the grade and most students are expected to get full credit. The final
 exam is the main check on understanding. Claude does a first pass and a person reviews its summary.
 
-Hints used, including the revealed step (level 4 of the hint ladder), do not lower the score.
+Each problem has a rubric in its instructor material (`authoring.md`, "Grading rubric"). Hints used,
+including the revealed step (level 4 of the hint ladder), do not lower the score.
 
 Suggested check, for each theory problem (for numerical problems, run the code, match it to the
 specification, and compare the stated predictions with the output):
@@ -68,7 +69,6 @@ specification, and compare the stated predictions with the output):
 - [ ] Lean versions of lecture-note results (a course module students can import).
 - [ ] Standard setup text, for the templates' setup field, for a Lean + Mathlib project and a coding
       agent.
-- [ ] Grading rubrics as part of the instructor material.
 - [ ] Try the numerical template (`kalman-decomposition`) in a student session and revise.
 - [ ] Representative final-exam questions, on homework or as an in-class quiz of at most 15 minutes.
 - [ ] Final grading scheme.

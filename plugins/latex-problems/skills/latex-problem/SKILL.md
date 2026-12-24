@@ -73,8 +73,8 @@ sets.
    - **Check questions:** for a problem with an AI-guided version, the same questions as the guide,
      with answers. They are optional and not graded.
    - **Grading rubric:** points per part and per submitted item, adding up to the problem's total.
-     For a guided problem, end with: hints used, and predictions revised with the revision recorded
-     in the log, do not lower the score.
+     For a guided problem, end with: hints used (including a revealed step), wrong turns, and
+     predictions revised with the revision recorded in the log, do not lower the score.
 
 For a problem with an AI-guided version, put what applies only to that version in
 `\begin{taggedblock}{ai-guided}`, including a sentence after the opening paragraph on what the version
