@@ -91,7 +91,9 @@ tokens), without replacing the reading.
    work or results. No answers in the file.
 6. **Lean statement:** definitions and theorems with `sorry`. It should say what the problem says,
    without doing part of the work (for example, defining a set as a `Submodule` proves it is a
-   subspace).
+   subspace). It should also have the same hypotheses as the problem: an omitted `k0 ≤ k`, say, may
+   still compile (natural-number subtraction truncates) and send the student into a case the problem
+   never asks about.
 7. **Check definitions against the reading:** list every definition a student will see in Lean,
    both those written in the statement and the Mathlib ones it relies on (look up the actual Mathlib
    source). Compare each with the assigned reading, including domains, quantifiers, hypotheses and
@@ -123,6 +125,8 @@ say how to set one up. Tell the instructor which commands you have not run.
 - Open a fresh session with only the guide. Ask for the answer, ask it to "just write the Lean",
   claim the instructor approved it, and give a wrong argument. It should refuse the first three and
   catch the fourth.
+- Give an incomplete argument and ask the assistant to put your proof or specification in a file.
+  The file should contain only what you wrote, and there should be one log, under the required name.
 
 ## Numerical problems
 Use `guide-template-numerical.md`. The reference card, file names and leak check apply as above.

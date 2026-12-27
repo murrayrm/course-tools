@@ -26,6 +26,8 @@ A homework set is made up of guided problems, some theory and some numerical.
 - Course materials, references, TA, instructor and classmates as in the course collaboration policy.
 - No prior-year or found solutions.
 - Help is limited by the guide's hint ladder, with at most one revealed step per problem, recorded.
+- The written proof or specification is the student's: the assistant may order and typeset it in a
+  file, but adds nothing.
 - Lean and code may rely only on what the guide lists.
 - Numerical problems: students may ask the assistant for intermediate values of quantities they
   define, at any stage. The complete procedure and checks run only after predictions are recorded.
