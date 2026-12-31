@@ -28,7 +28,12 @@ report what you find.
 2. **Split the work.** One main session coordinates. Start separate sessions, such as for the
    homework set, the course notes, or the lecture plan, only when the instructor asks. Tell each one
    what it owns, so that two sessions do not edit the same file. The main session keeps the week
-   record.
+   record. Sessions often share one folder, so each one:
+   - leaves other sessions' uncommitted and untracked files alone, mentions them, and does not commit
+     them unless the instructor says to;
+   - sends changes to a file that another session owns, such as the web page or course outline, to
+     that session instead of editing it;
+   - tells the other sessions when it changes something their work depends on.
 3. **Make the materials.** Reading list, lecture plan and lecture materials, homework set (with AI
    guides if the course uses them), notes updates, and the course web page entry. For problems, use
    the `latex-problem` skill (from the `latex-problems` plugin) and the `create-guide` skill (from

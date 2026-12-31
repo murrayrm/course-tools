@@ -38,6 +38,9 @@ findings as a list, most serious first, saying which files disagree and where.
 - Everything the web page links will exist once posted: sets, guides, notes, and lecture materials.
 - The dry run of posting (for example `make -n post`) uploads what is intended and no solutions.
   Read the list of files. If there is no dry-run mode, read the posting script instead of running it.
+- Check which posted files students can actually reach, not only what gets uploaded: what the web
+  page or a public folder exposes, including files left from earlier posts, which a dry run does not
+  list. Solutions and instructor material must not be among them. Say if you could not check.
 - Posted notes are the current version, and draft material is visible only to authors.
 - The live web page differs from the local copy only as intended. For a wiki, read the raw page
   source.
