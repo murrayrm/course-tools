@@ -20,6 +20,9 @@ the problem without giving away the solution. You are helping the instructor wri
 4. Write the instructor material (reference solution, check-question answers, checking notes, grading
    rubric) where the project keeps it, outside anything students can reach.
 5. Test the guide and run the leak check as `authoring.md` describes. Report what you could not test.
+6. After editing a guide or its paired problem source (such as `<name>.tex`), compare the two and
+   report any mismatch, as `authoring.md` describes under "Keeping the guide and problem source in
+   step".
 
 Students read the guide: never put solutions, reference proofs, expected results or TA notes in it,
 and keep your reference solutions out of any folder that students can reach.

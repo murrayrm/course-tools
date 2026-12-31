@@ -21,6 +21,19 @@ default put it in `<name>-instructor.md`, with any `<name>.lean` or `<name>.py` 
 course already keeps this material somewhere, such as in the problem's source file, put it there
 instead. Never put it in a folder that guides are posted or copied from.
 
+## Keeping the guide and problem source in step
+A guide is often paired with a problem source, such as `<name>.tex`, that holds the problem and its
+solution. After editing either one, compare them and report any mismatch in:
+
+- the problem statement: hypotheses, definitions and what is to be shown;
+- the files students submit;
+- the check questions, and whether the answers in the source still answer them;
+- the Lean theorem statements, which must be identical in the guide and in `<name>.lean`, if there
+  is one.
+
+Wording and markup may differ. Comparing means reading solutions: never copy a solution or answer
+from the source, `.lean` or `.py` files into the guide.
+
 ## Grading rubric
 Every graded problem has one, in the instructor material and never in the guide. Ask for the
 problem's points in the set if you do not know them. If the course keeps instructor material in LaTeX
