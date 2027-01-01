@@ -11,7 +11,7 @@ maintained separately and are not part of this repository.
 | [`plugins/guided-homework/`](plugins/guided-homework/) | Claude Code plugin for writing homework problems that students work through with an AI tutor |
 | [`plugins/latex-problems/`](plugins/latex-problems/) | Claude Code plugin for writing LaTeX problem files with solutions and instructor notes |
 | [`plugins/course-prep/`](plugins/course-prep/) | Claude Code plugin for preparing and checking one week of a course |
-| [`AGENTS.md`](AGENTS.md) | Instructions for AI coding assistants working in the course folders |
+| [`AGENTS.md`](AGENTS.md) | Instructions for AI coding assistants working on this repository |
 
 ## Guided homework
 

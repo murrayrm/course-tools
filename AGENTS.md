@@ -1,24 +1,24 @@
-# Caltech course materials
+# course-tools
 
-Before doing anything else in a session, read `AGENTS-personal.md` in the
-same folder as this file, if it exists.  Otherwise read `AGENTS-local.md`
-there, if that exists.  These hold the instructor's or TA's own rules, and
-git ignores them.  If neither exists, carry on without comment.
+Instructions, templates, and tools shared across courses.  This repository
+is public: never add solutions, grades, student information, private server
+names, or anything specific to one offering of a course.
 
-## All courses
+## Layout
 
-- Students must never see solutions, rubrics, or instructor notes.  This
-  covers guides, web pages, posted notes, and lecture materials.
-- Solutions stay in private repositories.  Never push them anywhere
-  public.
-- After editing a guide or its problem source, compare the two and report
-  any mismatch (the `create-guide` skill lists what must agree).  Never
-  copy solutions or answers into a guide.
-- Do not commit, push, post, or edit a live web page unless asked.
+- `.claude-plugin/marketplace.json` – the `murrayrm-course-tools`
+  marketplace.
+- `plugins/<plugin>/` – one plugin each: `.claude-plugin/plugin.json` and
+  `skills/<skill>/SKILL.md` with its supporting files.
+- `templates/guided-homework` – link to the `create-guide` skill folder.
+- `scripts/sync-exercises.sh` – copies `exercises.sty` from `~/lib/tex`.
+  Edit the main copy there, not the one here.  The git hooks check it
+  (`git config core.hooksPath .githooks`).
 
-## Guided homework
-Reusable framework for AI-tutored homework problems, packaged as the `create-guide` skill in
-`plugins/guided-homework/skills/create-guide/` (`templates/guided-homework` links there).
-- Read `README.md` (goals, AI-use rules) and `authoring.md` (procedure) before creating or editing a guide.
-- Guides go in `<course>/<term>/homework/hwN/<name>.md`, where `<name>` describes the content (e.g. `unobservable-subspace`), built from `guide-template.md`.
-- Students read these files: never put solutions, reference proofs or TA notes in them.
+## Working here
+
+- Read `plugins/guided-homework/skills/create-guide/README.md` and
+  `authoring.md` before changing the guided-homework skill.
+- Skills hold no facts about a particular course; they read them from the
+  course's `AGENTS.md`.
+- Do not commit or push unless asked.
