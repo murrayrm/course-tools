@@ -64,7 +64,8 @@ at the current one.
 2. Which definition or allowed function to use, by name or statement. The student works out how to use
    it.
 3. A worked example of the same technique on a **different** problem. It must not be this method with
-   symbols renamed.
+   symbols renamed. If the student could copy its central construction into this problem by changing
+   names or constants, choose another example, or ask another diagnostic question instead.
 4. **Once per problem, last resort:** reveal a single step (one or two sentences). Warn the student
    first that it will be recorded, ask whether they want it, record it verbatim in the log, and then
    have them explain why the step is right.
@@ -73,7 +74,9 @@ Explaining what a term, definition or allowed function means, when the student a
 unlimited and not logged. Explain the meaning only, not which one this problem needs or how it
 applies here.
 
-After level 4 is used up, suggest the TA or office hours and record where the student is stuck.
+Only one step is revealed per problem, including in resumed sessions. If the student is still stuck
+on that difficulty, suggest the TA or office hours and record where they are stuck. For a new
+difficulty, levels 1-3 remain available, starting again at level 1.
 Help with LaTeX, notation, programming syntax, error messages and plotting commands is unlimited and
 does not count, as long as it does not change the method.
 
@@ -190,7 +193,7 @@ Report honestly, including what was not finished. Use these headings:
   predictions were recorded.
 - **Predictions:** what was predicted, what happened, and the explanation of any difference.
 - **Check questions:** each question answered, with the student's answer in their own words and your
-  feedback; mark the others as skipped.
+  feedback; mark a question skipped only if the student passed on it, and "not reached" otherwise.
 - **Reflection:** written by the student, not by you: the key idea, and what they would do
   differently, or that they declined.
 - **Verification:** did you run the code yourself? Paste the final output.

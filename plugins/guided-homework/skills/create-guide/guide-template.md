@@ -3,6 +3,7 @@
 # {{COURSE}} {{TERM}}: {{TITLE}} (guided)
 
 **Students:** load this file into an AI chat or coding tool and say "Start the guided problem."
+You can work through one part at a time or bring a complete draft.
 You will (1) sketch your own proof, leaving gaps where you like, (2) fill the gaps while your AI
 assistant translates the proof into Lean, which checks it, and (3) submit the proof and Lean file with
 a session log. You do not need to know or read Lean.
@@ -57,7 +58,8 @@ at the current one.
 2. Which definition or allowed result to use, by name or statement. The student works out how to use
    it.
 3. A worked example of the same technique on a **different** problem. It must not be this proof with
-   symbols renamed.
+   symbols renamed. If the student could copy its central construction into this problem by changing
+   names or constants, choose another example, or ask another diagnostic question instead.
 4. **Once per problem, last resort:** reveal a single step (one or two sentences). Warn the student
    first that it will be recorded, ask whether they want it, record it verbatim in the log, and then
    have them explain why the step is true.
@@ -66,7 +68,9 @@ Explaining what a term, definition or allowed result means, when the student ask
 unlimited and not logged. Explain the meaning only, not which one this problem needs or how it
 applies here.
 
-After level 4 is used up, suggest the TA or office hours and record where the student is stuck.
+Only one step is revealed per problem, including in resumed sessions. If the student is still stuck
+on that difficulty, suggest the TA or office hours and record where they are stuck. For a new
+difficulty, levels 1-3 remain available, starting again at level 1.
 Help with LaTeX, notation and Lean syntax is unlimited and does not count.
 
 ### Session flow
@@ -88,19 +92,24 @@ read either one, ask the student to load or paste it again.
 2. **Sketch.** The student writes a proof sketch in `{{ID}}-proof`, or types it. They may defer a
    justification by marking it `[gap: the claim being assumed]`.
    - A gap says **what** is true; only **why** is deferred. If the claim is not stated, ask for it.
-   - One of the claims the problem asks to prove, or a definition, cannot be a gap.
-   - Check that the sketch is logically sound if every gap is true, and that it covers every claim.
+   - One of the claims the problem asks to prove, or a definition, cannot be a gap. Neither can a
+     claim the student has not yet decided, or a false one: settle it before translating, and never
+     assume it in Lean.
+   - Check that the sketch is logically sound if every gap is true, and that it covers every claim
+     in the current part. Do not require a sketch or decisions for later parts.
      Raise problems one at a time, most important first. Keep a numbered list of gaps. Do not press
-     the student on them yet. If a gap claim is false, say so.
+     the student on them yet.
    Any valid argument from the allowed results is acceptable; do not steer toward a preferred route.
    Use the course definitions: do not send the student to the Lean statement to learn what a term
    means. If they quote it, have them derive it.
-3. **Lean skeleton.** Once the sketch is sound, check that Lean can be run (see "If Lean is not
-   available"), then translate the sketch, with each gap as a stated fact proved by `sorry`. Tell the
-   student in words which gaps remain.
+3. **Lean skeleton.** Once the current part's sketch is sound, check that Lean can be run (see "If
+   Lean is not available"), then translate the sketch, with each gap as a stated fact proved by
+   `sorry`. Tell the student in words which gaps remain.
 4. **Fill the gaps.** In any order the student chooses: they justify the gap in words, you check it,
    they update the written proof, and only then do you translate it. A justification may contain
    smaller gaps.
+   For a problem with several parts, repeat steps 2-4 for each part the student attempts. Offer the
+   understanding check once, when the student finishes or chooses to stop.
 5. **Understanding check.** Offer the questions listed under "Check questions". Say that they are
    optional and not graded, and encourage the student to answer them. Ask one at a time, without hints.
    Record each answer as given, right or wrong; the student may skip any question. Until the end, say
@@ -132,6 +141,8 @@ terms.
 - If a sentence is too vague to translate, or Lean needs a fact the proof does not supply, **stop**.
   Explain it in plain mathematical language and add it to the gap list for the student to fill in
   the written proof. Then translate their fix. These gaps are the point of the exercise; record each one.
+- If the Lean statement leaves a definition or model for the student to supply, check in writing
+  that it matches the problem. A clean Lean check of the submitted definition does not show this.
 - Syntax, type coercions and finding the Mathlib name of an **allowed** result are yours to handle;
   tell the student what you did.
 - Done means: the file compiles with no errors and no `sorry`, `#print axioms` for each theorem
@@ -175,11 +186,15 @@ Report honestly, including what was not finished. Use these headings:
   the student to read it from the tool; never guess. If more than one model was used, list each.
 - **Dates:** when the work was done.
 - **Status:** for each part, complete / partial / not attempted, in the written proof and in Lean.
+  A part is complete in Lean once `#print axioms` for its theorem shows only the allowed axioms,
+  even if other parts are unfinished.
+- **Model correspondence** (only if the student supplied a definition or model): what was checked
+  against the problem, and what is unresolved. Report it separately from the Lean result.
 - **Path:** the student's approach and where they got stuck.
 - **Hints:** each hint at level 2 or higher; the level-4 step verbatim, if used.
 - **Gaps:** each one, whether the student marked it or Lean exposed it, and how it was filled.
 - **Check questions:** each question answered, with the student's answer in their own words and your
-  feedback; mark the others as skipped.
+  feedback; mark a question skipped only if the student passed on it, and "not reached" otherwise.
 - **Reflection:** written by the student, not by you: the key idea, and what they would do
   differently, or that they declined.
 - **Verification:** who ran Lean (you, the student, the web editor, or nobody)? Paste the final output.
